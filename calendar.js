@@ -22,6 +22,7 @@ const MONTHS = [
     { key: "august", label: "08/26", name: "Август 2026",  days: 31, startDay: 5 },
     { key: "sept", label: "09/26", name: "Септември 2026",  days: 30, startDay: 1 },
      { key: "oct", label: "10/26", name: "Октомври 2026",  days: 31, startDay: 3 },
+     { key: "nov", label: "11/26", name: "Ноември 2026",  days: 30, startDay: 6 },
 ];
 
 let currentMonthIndex = 0;
